@@ -9,7 +9,7 @@ description: Politique de confidentialité de Studio We Are — données collect
 ## Responsable du traitement
 
 Studio We Are — Luc Lagasquie  
-220 chemin du Bartassou, 46700 Sérignac, France
+1280 chemin de la viste, 46330 Sauliac-sur-Célé
 
 ## Données collectées
 

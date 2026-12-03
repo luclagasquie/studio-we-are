@@ -37,7 +37,7 @@
 **Raison sociale / Éditeur :** Studio We Are  
 **Fondateur & responsable de publication :** Luc Lagasquie  
 **SIRET :** 512 352 485 00050  
-**Adresse :** 220 chemin du Bartassou, 46700 Sérignac, France  
+**Adresse :** 1280 chemin de la viste, 46330 Sauliac-sur-Célé  
 **Hébergeur :** Cloudflare, Inc. — 101 Townsend St, San Francisco, CA 94107, USA
 
 ---
@@ -61,6 +61,7 @@
 ## Page : Accueil (`/`)
 
 ### Hero
+
 - Accroche principale courte et percutante (ex. : "Des sites qui travaillent pour vous.")
 - Sous-titre explicitant l'activité en une phrase
 - 2 CTA : **"Découvrir nos services"** (ancre vers la grille) + **"Prendre contact"** (lien `/contact`)
@@ -72,16 +73,19 @@
 - Entrée animée du texte : fade-in + légère translation verticale (CSS uniquement)
 
 ### Introduction
+
 - Paragraphe court présentant l'humain derrière We Are
 - Mise en avant de l'expérience (15+ ans, fondée en 2009)
 - Ton : direct, chaleureux, sans jargon inutile
 - Lien ou scroll vers la grille de services
 
 ### Grille de services (aperçu)
+
 Afficher 4 à 6 cartes de services. Chaque carte : icône ou illustration, titre, phrase d'accroche, lien "En savoir plus".  
 Animation d'entrée : apparition en cascade (stagger) au scroll — fade-in + slide-up CSS.
 
 Services à représenter :
+
 1. Site vitrine / plaquette en ligne
 2. Site e-commerce (WooCommerce / Shopify)
 3. Site WordPress sur-mesure (Bricks / Etch)
@@ -91,12 +95,14 @@ Services à représenter :
 7. Photographie & contenu visuel
 
 ### Section logos clients
+
 - Frise de logos (clients directs + agences partenaires dont Euré-k !)
 - Titre discret : "Ils nous font confiance"
 - Données depuis `src/data/clients.json`
 - Animation : fade-in groupé au scroll
 
 ### Section CTA finale
+
 - Titre : "Parlons de votre projet"
 - Texte court incitant à la prise de contact
 - Bouton → `/contact`
@@ -106,11 +112,13 @@ Services à représenter :
 ## Page : Services (`/services`)
 
 ### Structure générale
+
 Deux grandes familles de sites à distinguer visuellement et clairement :
 
 ---
 
 #### ① Sites rapides à mettre en place
+
 > Pour les besoins urgents, les budgets maîtrisés ou les projets simples.
 
 - Basés sur des thèmes ou starters éprouvés
@@ -121,6 +129,7 @@ Deux grandes familles de sites à distinguer visuellement et clairement :
 ---
 
 #### ② Sites réalisés de A à Z
+
 > Pour les projets ambitieux, durables, entièrement personnalisés.
 
 - Développement sur-mesure (WordPress + Bricks, Astro, Headless WordPress)
@@ -133,28 +142,33 @@ Deux grandes familles de sites à distinguer visuellement et clairement :
 
 ### Détail des offres techniques
 
-| Offre | Stack | Idéal pour |
-|-------|-------|-----------|
-| WordPress classique | WordPress + Bricks ou Etch | Clients souhaitant gérer leur contenu |
-| WordPress Headless | WordPress CMS + Astro front | Performance maximale + gestion contenu |
-| Astro statique | Astro + Markdown/CMS headless | Sites rapides sans back-office |
-| WooCommerce | WordPress + WooCommerce | E-commerce avec besoins spécifiques |
-| Shopify | Shopify | E-commerce clé en main |
+| Offre               | Stack                         | Idéal pour                             |
+| ------------------- | ----------------------------- | -------------------------------------- |
+| WordPress classique | WordPress + Bricks ou Etch    | Clients souhaitant gérer leur contenu  |
+| WordPress Headless  | WordPress CMS + Astro front   | Performance maximale + gestion contenu |
+| Astro statique      | Astro + Markdown/CMS headless | Sites rapides sans back-office         |
+| WooCommerce         | WordPress + WooCommerce       | E-commerce avec besoins spécifiques    |
+| Shopify             | Shopify                       | E-commerce clé en main                 |
 
 ### Encart : Photographie & contenu visuel
+
 Luc Lagasquie est photographe de paysages et de voyage. Cette compétence est proposée en complément du développement web :
+
 - Reportage d'entreprise, portraits, photos de locaux ou de produits
 - Paysages et ambiances pour illustrer l'identité d'une marque ou d'un territoire
 - Contenu prêt à l'emploi pour le site, les réseaux sociaux, la communication imprimée
 - Cohérence garantie entre l'image produite et le site développé
 
 ### Encart : Collaboration avec Céline Andrieux
+
 Section ou encart valorisant le binôme développeur × graphiste :
+
 - Identité visuelle, maquettes, direction artistique
 - Intégration précise dans Bricks ou en code
 - Mettre en avant la qualité artisanale du résultat final
 
 ### Encart : Veille technologique
+
 Texte court : veille active, usage des derniers outils (IA, automatisations, nouveaux frameworks), passion pour la tech. Rester accessible pour le lecteur non technique — éviter les listes d'outils exhaustives.
 
 ---
@@ -162,24 +176,26 @@ Texte court : veille active, usage des derniers outils (IA, automatisations, nou
 ## Page : Photographie (`/photographie`)
 
 ### Objectif
+
 Présenter la pratique photographique de Luc Lagasquie comme une compétence complémentaire au développement — et proposer ce service aux clients qui ont besoin de contenu visuel pour leur site ou leur communication.
 
 ### Contenu
+
 - Introduction courte sur la pratique : paysages, voyage, reportage
 - Galerie organisée par thématique ou chronologie (paysages / portraits / reportage entreprise)
 - Mention du service : production de contenu photographique sur commande
 - CTA → `/contact` avec objet pré-sélectionné "Photographie"
 
 ### Composants
+
 - `PhotoGallery.astro` : grille masonry ou grille uniforme, images optimisées
 - Lightbox optionnelle (CSS-only ou bibliothèque légère sans dépendance lourde)
 - Les photos sont stockées dans `src/assets/sections/` et `src/assets/about/`
 
 ---
 
-
-
 ### Parcours du fondateur — Luc Lagasquie
+
 - Création de l'activité en 2009 (au lycée)
 - Plus de 15 ans d'expérience
 - Travail avec des agences, des graphistes et des clients en direct
@@ -189,15 +205,18 @@ Présenter la pratique photographique de Luc Lagasquie comme une compétence com
 ### Collaborateurs
 
 #### Céline Andrieux — Graphiste
+
 - Présentation de la collaboration : identité visuelle, direction artistique, maquettes
 - Ce qu'apporte ce partenariat au client : cohérence visuelle + technique
 
 #### Euré-k ! — Agence de communication
+
 - Présentation de la relation partenaire
 - Nature de la collaboration : prestations techniques pour l'agence
 - Lien vers leur site (si accord)
 
 ### Illustration / photographie
+
 La page À propos doit être visuellement soignée : portrait, photo d'ambiance ou illustration. Éviter un rendu purement textuel. Prévoir un emplacement `src/assets/about/` pour les visuels.
 
 ---
@@ -205,13 +224,16 @@ La page À propos doit être visuellement soignée : portrait, photo d'ambiance 
 ## Page : Réalisations (`/realisations`)
 
 ### Grille de projets
+
 - Composant `<ProjectCard>` : visuel/capture, nom du client, secteur, stack utilisée, lien vers l'étude de cas
 - Filtres optionnels : par type (vitrine, e-commerce, Astro, WordPress…)
 - Données depuis les Content Collections Astro (`src/content/projets/`)
 - Animation : apparition en cascade au scroll
 
 ### Contenu initial (demi-contenu)
+
 Pour le lancement, chaque projet aura :
+
 - Un titre et une courte description (1 à 3 phrases)
 - Une capture d'écran ou visuel représentatif
 - La stack technique utilisée (badges)
@@ -221,7 +243,9 @@ Pour le lancement, chaque projet aura :
 Les textes détaillés seront complétés ultérieurement. Le frontmatter MDX doit prévoir tous les champs dès le départ.
 
 ### Études de cas (`/realisations/[slug]`)
+
 Structure type pour chaque cas :
+
 1. **Contexte** : qui est le client, quel était le besoin
 2. **Solution apportée** : choix techniques, parti pris
 3. **Résultat** : captures d'écran, métriques si disponibles
@@ -239,9 +263,9 @@ description: "Description courte du projet (1-2 phrases)."
 secteur: "Commerce / Artisanat / Culture / Collectivité / ..."
 type: "vitrine | e-commerce | wordpress | astro | headless"
 stack: ["WordPress", "Bricks", "WooCommerce"]
-url: "https://..."   # optionnel
+url: "https://..." # optionnel
 image: "./captures/nom-client.jpg"
-draft: false         # true = visible en développement uniquement
+draft: false # true = visible en développement uniquement
 date: 2024-06
 ---
 ```
@@ -251,7 +275,9 @@ date: 2024-06
 ## Page : Contact (`/contact`)
 
 ### Formulaire
+
 Champs :
+
 - Nom / Prénom
 - Email
 - Téléphone (optionnel)
@@ -265,6 +291,7 @@ Champs :
 Le formulaire doit fonctionner en **progressive enhancement** : soumission HTML native en premier lieu, amélioration JS optionnelle (feedback visuel, validation côté client).
 
 ### Informations complémentaires
+
 - Email direct (lien `mailto:`)
 - Localisation : Lot, France (mention textuelle)
 - Mention : "Nous travaillons à distance sans contrainte géographique" (références Canada, Suisse)
@@ -280,13 +307,14 @@ Le formulaire doit fonctionner en **progressive enhancement** : soumission HTML 
 Éditeur : Studio We Are
 Responsable de publication : Luc Lagasquie
 SIRET : 512 352 485 00050
-Adresse : 220 chemin du Bartassou, 46700 Sérignac, France
+Adresse : 1280 chemin de la viste, 46330 Sauliac-sur-Célé
 Hébergeur : Cloudflare, Inc. — 101 Townsend St, San Francisco, CA 94107, USA
 ```
 
 Compléter avec : responsable de publication, contact email, propriété intellectuelle, limitation de responsabilité.
 
 ### Politique de confidentialité (`/politique-confidentialite`)
+
 - Données collectées : formulaire de contact (nom, email, message), analytics éventuels
 - Base légale : intérêt légitime / consentement
 - Durée de conservation
@@ -300,6 +328,7 @@ Compléter avec : responsable de publication, contact email, propriété intelle
 ## Thème visuel & design system
 
 ### Mode par défaut : clair (blanc cassé / beige)
+
 - **Fond principal** : blanc cassé légèrement beige — ex. `#f5f2ee` ou `#f7f4f0` (à affiner selon les inspirations)
 - Typographie sombre sur fond clair
 - Accents couleur : à définir selon direction de marque — éviter le bleu générique
@@ -324,7 +353,9 @@ Compléter avec : responsable de publication, contact email, propriété intelle
 ```
 
 ### Animations (CSS uniquement — pas de GSAP, pas de bibliothèque JS d'animation)
+
 Règles strictes :
+
 - **Fade-in** : `opacity: 0 → 1`, durée 0.4–0.6s, easing `ease-out`
 - **Slide-up** : `translateY(24px) → 0`, combiné avec fade-in
 - **Stagger** : `animation-delay` croissant entre éléments d'une liste ou grille
@@ -332,19 +363,23 @@ Règles strictes :
 - Respecter impérativement `prefers-reduced-motion` : désactiver toutes les animations si la préférence est activée
 
 ### Aspect visuel
+
 Le site doit être **visuellement fort**, en s'appuyant en priorité sur le **catalogue photographique de Luc Lagasquie** :
+
 - Paysages du Lot et de voyage pour les fonds de section, le hero, et les transitions visuelles
 - Portraits pour la page À propos
 - Photos de reportage pour illustrer les réalisations si disponibles
 - Éviter tout visuel de stock — l'authenticité des photos personnelles est un atout différenciant
 
 Autres principes visuels :
+
 - Grande typographie pour les titres de section
 - Captures d'écran des réalisations mises en scène (mockups sur fond sombre ou contexte device)
 - Espaces négatifs généreux
 - Icônes SVG inline ou bibliothèque légère (Phosphor Icons ou Lucide)
 
 ### Dossier Inspiration
+
 Un dossier `inspiration/` contenant des références visuelles a été fourni.  
 **→ Consulter ce dossier avant toute décision de design.**
 
@@ -414,6 +449,7 @@ src/
 ```
 
 ### Cloudflare Pages Functions
+
 Fichier `functions/contact.js` : traitement du formulaire de contact côté serveur.  
 Prévoir : validation des champs, vérification du honeypot, envoi email.
 
@@ -446,6 +482,7 @@ Prévoir : validation des champs, vérification du honeypot, envoi email.
 ## Ton éditorial & copywriting
 
 ### Valeurs à mettre en avant en priorité
+
 Le site doit incarner ces valeurs dans chaque page, chaque section, chaque formulation :
 
 - **L'artisanat** : chaque site est conçu avec soin, pensé dans ses détails, pas industrialisé. On ne livre pas un template rempli, on construit quelque chose.
@@ -454,9 +491,11 @@ Le site doit incarner ces valeurs dans chaque page, chaque section, chaque formu
 - **Le conseil** : l'expertise technique est mise au service de décisions éclairées. On aide le client à choisir la bonne solution, pas la plus complexe.
 
 ### L'IA comme outil, pas comme finalité
+
 L'intelligence artificielle est utilisée pour accélérer certaines étapes du développement et de la production. Elle reste un outil au service du travail humain — elle n'en définit ni la qualité ni l'intention. Cette nuance mérite d'être exprimée clairement si le sujet est abordé sur le site, sans en faire un argument marketing central.
 
 ### Règles de rédaction
+
 - **Clair et direct** — le client non-technique doit tout comprendre sans effort
 - **Concret** — chiffres, exemples, résultats tangibles plutôt que formules vagues
 - **Chaleureux sans être familier** — ton professionnel, accessible, qui inspire confiance
@@ -477,4 +516,4 @@ L'intelligence artificielle est utilisée pour accélérer certaines étapes du 
 
 ---
 
-*Dernière mise à jour : mars 2026*
+_Dernière mise à jour : mars 2026_
